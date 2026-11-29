@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Minimal Launcher</string>
+    <string name="settings_title">Minimal Launcher Settings</string>
+    <string name="search_hint">Search apps or calculate (e.g. 24*15)…</string>
+    <string name="favorites_header">Favorites</string>
+    <string name="all_apps_header">All Apps</string>
+    <string name="notification_listener_label">Minimal Launcher Notifications &amp; Media</string>
+    <string name="accessibility_service_label">Minimal Launcher Gestures (Double-tap Lock)</string>
+    <string name="accessibility_service_desc">Enables double-tap on empty home screen space to lock your phone and swipe down to open the notification shade. No data is collected.</string>
+    <string name="pin_favorite">Pin to Favorites</string>
+    <string name="unpin_favorite">Remove from Favorites</string>
+    <string name="rename_app">Rename App</string>
+    <string name="hide_app">Hide App</string>
+    <string name="app_info">App Info</string>
+    <string name="uninstall_app">Uninstall</string>
+    <string name="no_apps_found">No matching apps</string>
+    <string name="search_web">Search web for "%1$s"</string>
+    <string name="calc_result">= %1$s</string>
+</resources>
