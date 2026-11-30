@@ -21,6 +21,17 @@ jobs:
 
     - name: Extract project zip
       run: unzip -o MinimalLauncher.zip
+ 
+    - name: Set up Gradle
+      uses: gradle/actions/setup-gradle@v4
+
+    - name: Ensure Gradle wrapper exists
+      run: |
+          if [ ! -f gradle/wrapper/gradle-wrapper.jar ]; then
+            gradle wrapper --no-daemon
+          fi
+          chmod +x gradlew
+
 
     - name: Grant execute permission for gradlew
       run: chmod +x gradlew
