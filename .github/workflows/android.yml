@@ -22,9 +22,6 @@ jobs:
     - name: Extract project zip
       run: unzip -o MinimalLauncher.zip
 
-    - name: Move files to root
-      run: find . -mindepth 2 -exec mv -t . {} +
-
  
     - name: Set up Gradle
       uses: gradle/actions/setup-gradle@v4
@@ -43,6 +40,9 @@ jobs:
 
     - name: Build with Gradle
       run: ./gradlew assembleDebug
+
+      working-directory: MinimalLauncher
+
 
     - name: Upload APK
       uses: actions/upload-artifact@v4
