@@ -19,8 +19,12 @@ jobs:
         distribution: 'temurin'
         cache: gradle
 
+    - name: Extract project zip
+      run: unzip -o MinimalLauncher.zip
+
     - name: Grant execute permission for gradlew
       run: chmod +x gradlew
+
 
     - name: Build with Gradle
       run: ./gradlew assembleDebug
@@ -30,5 +34,4 @@ jobs:
       with:
         name: app-debug
         path: app/build/outputs/apk/debug/app-debug.apk
-    - name: Extract project zip
-      run: unzip -o MinimalLauncher.zip
+
