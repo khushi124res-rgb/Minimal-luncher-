@@ -26,9 +26,9 @@ jobs:
     - name: Ensure wrapper and build
       run: |
           if [ ! -f MinimalLauncher/gradle/wrapper/gradle-wrapper.jar ]; then
-            cd MinimalLauncher && gradle wrapper --no-daemon
+             gradle wrapper --no-daemon
           fi
-          cd MinimalLauncher && chmod +x gradlew && ./gradlew assembleDebug
+           chmod +x gradlew && ./gradlew assembleDebug
 
 
 
