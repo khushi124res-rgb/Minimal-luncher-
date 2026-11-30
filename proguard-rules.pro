@@ -1,0 +1,3 @@
+-keep class com.minimallauncher.app.model.** { *; }
+-keepattributes *Annotation*
+-dontwarn kotlin.**

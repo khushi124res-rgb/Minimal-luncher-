@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amoled_black">#000000</color>
+    <color name="wallpaper_scrim">#73000000</color>
+    <color name="dark_surface">#121212</color>
+    <color name="dark_card">#1E1E22</color>
+    <color name="light_bg">#F7F7F9</color>
+    <color name="light_card">#FFFFFF</color>
+    <color name="accent_teal">#4DD0E1</color>
+    <color name="accent_amber">#FFB74D</color>
+    <color name="text_primary_dark">#F5F5F7</color>
+    <color name="text_secondary_dark">#A0A4AE</color>
+    <color name="text_primary_light">#141619</color>
+    <color name="text_secondary_light">#5E6470</color>
+    <color name="divider_dark">#24262C</color>
+    <color name="divider_light">#E2E4E9</color>
+    <color name="launcher_bg_ic">#0D1117</color>
+</resources>
