@@ -25,11 +25,13 @@ jobs:
 
 
     - name: Ensure wrapper and build
+      working-directory: ./MinimalLauncher
       run: |
-          if [ ! -f MinimalLauncher/gradle/wrapper/gradle-wrapper.jar ]; then
-             gradle wrapper --no-daemon
-          fi
-           chmod +x gradlew && ./gradlew assembleDebug
+           if [ ! -f gradle/wrapper/gradle-wrapper.jar ]; then
+           gradle wrapper
+           fi
+           chmod +x gradlew
+           ./gradlew assembleDebug
 
     - name: Upload APK
       uses: actions/upload-artifact@v4
