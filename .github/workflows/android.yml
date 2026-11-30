@@ -31,4 +31,4 @@ jobs:
         name: app-debug
         path: app/build/outputs/apk/debug/app-debug.apk
     - name: Extract project zip
-        run: unzip -o MinimalLauncher.zip
+      run: unzip -o MinimalLauncher.zip
