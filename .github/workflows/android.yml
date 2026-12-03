@@ -21,7 +21,7 @@ jobs:
 
     
     - name: Extract project zip
-      run: unzip -o MinimalLauncher_v3_5.zip
+      run: unzip -o MinimalLauncher_v3_7.zip
 
 
     - name: Ensure wrapper and build
