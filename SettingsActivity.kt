@@ -31,6 +31,9 @@ import kotlinx.coroutines.launch
 import java.util.UUID
 
 class SettingsActivity : AppCompatActivity() {
+companion object {
+    private const val WIDGET_HOST_ID = 1024 // Any unique positive integer
+}
 
     private lateinit var binding: ActivitySettingsBinding
     private lateinit var prefs: PrefsManager
